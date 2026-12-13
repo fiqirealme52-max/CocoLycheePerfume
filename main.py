@@ -1,3 +1,6 @@
+# Original inspired-by blend: bright citrus over a rosy, lychee-kissed floral heart.
+# Notes structure: Sicilian orange/bergamot top, May rose/jasmine/lychee heart,
+# patchouli/vetiver/vanilla/white musk base for a warm, soft, lasting dry-down.
 import os
 from pathlib import Path
 
